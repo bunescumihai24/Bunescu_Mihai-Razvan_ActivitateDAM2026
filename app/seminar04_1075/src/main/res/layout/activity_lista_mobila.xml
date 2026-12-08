@@ -11,12 +11,63 @@
         android:text="Inventar Mobilă"
         android:textSize="22sp"
         android:textStyle="bold"
-        android:layout_marginBottom="16dp"/>
+        android:layout_marginBottom="8dp"/>
 
+    <!-- Rândul 1: filtrare după categorie -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Spinner
+            android:id="@+id/spFiltruCategorie"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:entries="@array/categorii_mobila" />
+
+        <Button
+            android:id="@+id/btnFiltreaza"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Filtrează" />
+    </LinearLayout>
+
+    <!-- Rândul 2: alte operații -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="8dp">
+
+        <Button
+            android:id="@+id/btnToate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Toate" />
+
+        <Button
+            android:id="@+id/btnCalitate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:text="★ ≥ 4" />
+
+        <Button
+            android:id="@+id/btnStergeTot"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:text="Șterge tot" />
+    </LinearLayout>
 
     <ListView
         android:id="@+id/lvMobila"
         android:layout_width="match_parent"
-        android:layout_height="match_parent" />
+        android:layout_height="0dp"
+        android:layout_weight="1" />
 
 </LinearLayout>

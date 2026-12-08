@@ -63,13 +63,8 @@ public class MainActivity extends AppCompatActivity {
 
         //Butonul care trimite lista către a 3-a activitate
         btnVeziLista.setOnClickListener(v -> {
-            if(listaMobila.isEmpty()) {
-                Toast.makeText(this, "Lista este goală! Adaugă mobilă mai întâi.", Toast.LENGTH_SHORT).show();
-                return;
-            }
             Intent intentLista = new Intent(MainActivity.this, ListaMobilaActivity.class);
-            intentLista.putParcelableArrayListExtra("LISTA_MOBILA", listaMobila);
-            startActivity(intentLista);
+            startActivity(intentLista);   // lista se încarcă din baza de date, nu mai trimitem nimic
         });
 
         Button btnGalerieWeb = findViewById(R.id.btnGalerieWeb);
